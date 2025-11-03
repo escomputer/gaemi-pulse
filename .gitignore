@@ -1,0 +1,35 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+.venv/
+env/
+venv/
+*.egg-info/
+.DS_Store
+
+# ---- FastAPI / logs ----
+logs/
+*.log
+
+# ---- Java / Spring Boot ----
+target/
+build/
+*.class
+*.jar
+*.war
+*.iml
+.gradle/
+out/
+
+# ---- IDE / Tools ----
+.idea/
+.vscode/
+*.bat
+*.ps1
+
+# ---- System ----
+Thumbs.db
